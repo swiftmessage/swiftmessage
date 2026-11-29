@@ -1,96 +1,18 @@
-
 <div align="center">
 
-  <h1>👋 Добро пожаловать на мой GitHub!</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:176BDB,100:8B5CF6&height=190&section=header&text=Добро%20пожаловать%20на%20мой%20GitHub!&fontSize=31&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Приветствие" />
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Привет!+Добро+пожаловать+на+мой+GitHub!;Я+владелец+проекта+SwiftMessage;Разработчик+%7C+Создатель+%7C+Энтузиаст;Создаю+интересные+проекты+🚀" alt="Анимированное приветствие" />
-  </a>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=800&lines=Привет!+Я+владелец+SwiftMessage;Разрабатываю+веб+и+десктопные+приложения;JavaScript+%7C+HTML+%7C+CSS+%7C+Electron;Рад+видеть+тебя+на+моём+GitHub!)](https://git.io/typing-svg)
 
-  <p>
-    <b>💻 Разработчик | 🚀 Владелец SwiftMessage | 🌐 IT-энтузиаст</b>
-  </p>
+**💻 Разработчик · 🚀 Владелец SwiftMessage · 🌐 Создаю цифровые проекты**
 
-  <p>
-    Привет! Я занимаюсь разработкой программного обеспечения
-    и являюсь владельцем проекта
-    <a href="https://www.swiftmessage.org"><b>SwiftMessage</b></a>.
-    <br>
-    Увлекаюсь современными технологиями, созданием приложений
-    и развитием собственных проектов.
-    <br>
-    Постоянно изучаю новое, совершенствую навыки
-    и воплощаю идеи в жизнь.
-  </p>
+Привет! Я развиваю **[SwiftMessage](https://www.swiftmessage.org)**, занимаюсь разработкой приложений и изучаю новые технологии. Здесь делюсь проектами и результатами своей работы.
 
-  <a href="https://www.swiftmessage.org">
-    <img src="https://img.shields.io/badge/🌐_SwiftMessage-Официальный_сайт-58A6FF?style=for-the-badge" />
-  </a>
-  <a href="mailto:support@swiftmessage.org">
-    <img src="https://img.shields.io/badge/📩_Связаться-со_мной-0078D4?style=for-the-badge" />
-  </a>
+[![Сайт](https://img.shields.io/badge/Сайт-SwiftMessage-1479D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.swiftmessage.org)
+[![Почта](https://img.shields.io/badge/Почта-Написать-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:support@swiftmessage.org)
+[![GitHub](https://img.shields.io/badge/GitHub-swiftmessage-171515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/swiftmessage)
 
-</div>
-
----
-
-<h3 align="center">🛠️ Технологии и инструменты</h3>
-
-<div align="center">
-
-  <img src="https://skillicons.dev/icons?i=js,html,css,electron,vscode,git&theme=dark" alt="Мои технологии" />
-
-  <br><br>
-
-  <b>JavaScript • HTML5 • CSS3 • Electron • VS Code • Git</b>
-
-</div>
-
-<br>
-
----
-
-<h3 align="center">📊 Статистика GitHub</h3>
-
-<div align="center">
-
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=swiftmessage&show_icons=true&theme=tokyonight&hide_border=true" alt="Статистика GitHub" />
-  <img height="180" src="https://streak-stats.demolab.com?user=swiftmessage&theme=tokyonight&hide_border=true" alt="Активность GitHub" />
-
-</div>
-
-<br>
-
-<div align="center">
-
-  <h3>💻 Используемые языки</h3>
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swiftmessage&layout=compact&theme=tokyonight&hide_border=true" alt="Языки программирования" />
-
-</div>
-
----
-
-<h3 align="center">📬 Связаться со мной</h3>
-
-<div align="center">
-
-  <p>
-    Если у вас есть вопросы, предложения или идеи
-    для сотрудничества — буду рад общению!
-  </p>
-
-  <a href="https://www.swiftmessage.org">
-    <img src="https://img.shields.io/badge/Веб--сайт-SwiftMessage-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-
-  <a href="mailto:support@swiftmessage.org">
-    <img src="https://img.shields.io/badge/Email-Написать_мне-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-
-  <a href="https://github.com/swiftmessage">
-    <img src="https://img.shields.io/badge/GitHub-SwiftMessage-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+![Просмотры](https://komarev.com/ghpvc/?username=swiftmessage&style=for-the-badge&color=176BDB&label=ПРОСМОТРЫ)
 
 </div>
 
@@ -98,24 +20,48 @@
 
 <div align="center">
 
-  <h3>🚀 Немного обо мне</h3>
+### 🛠️ Технологии и инструменты
 
-  <p>
-    💙 Люблю создавать современные и удобные приложения.
-    <br>
-    ⚡ Развиваю собственный проект SwiftMessage.
-    <br>
-    🌍 Интересуюсь веб-разработкой и десктопными приложениями.
-    <br>
-    📚 Постоянно изучаю новые технологии.
-  </p>
+<img src="https://skillicons.dev/icons?i=js,html,css,electron,vscode,git&theme=dark" alt="JavaScript, HTML, CSS, Electron, VS Code, Git" />
 
-  <br>
+### 📊 Моя статистика
 
-  <b>💙 Каждая строка кода — шаг к чему-то большему.</b>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=swiftmessage&show_icons=true&theme=tokyonight&hide_border=true&locale=ru" alt="GitHub статистика" />
+<img height="180" src="https://streak-stats.demolab.com?user=swiftmessage&theme=tokyonight&hide_border=true&locale=ru" alt="Серия активности" />
 
-  <br><br>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swiftmessage&layout=compact&theme=tokyonight&hide_border=true&locale=ru" alt="Популярные языки" />
 
-  <sub>© SwiftMessage | Сделано с ❤️</sub>
+### 🏆 Достижения
+
+<img width="98%" src="https://github-profile-trophy.vercel.app/?username=swiftmessage&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="Трофеи GitHub" />
+
+### 📈 График активности
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=swiftmessage&theme=tokyo-night&hide_border=true" alt="График активности" />
+
+### 🐍 Змейка коммитов
+
+![Змейка](https://raw.githubusercontent.com/swiftmessage/swiftmessage/output/github-contribution-grid-snake-dark.svg)
+
+### 🏙️ 3D-календарь коммитов
+
+<img width="98%" src="https://raw.githubusercontent.com/swiftmessage/swiftmessage/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D-календарь активности" />
+
+### 👾 Космическая мини-игра
+
+<img width="98%" src="https://raw.githubusercontent.com/swiftmessage/swiftmessage/output/gh-space-shooter.gif" alt="Космическая игра по коммитам" />
+
+---
+
+### 📬 Связаться со мной
+
+**Есть идея или предложение? Напиши мне!**
+
+[![Email](https://img.shields.io/badge/support%40swiftmessage.org-Написать-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:support@swiftmessage.org)
+[![Website](https://img.shields.io/badge/swiftmessage.org-Перейти-1479D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.swiftmessage.org)
+
+**💙 Каждая строка кода — шаг к чему-то большему.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:176BDB,100:8B5CF6&height=110&section=footer" alt="Нижний баннер" />
 
 </div>
