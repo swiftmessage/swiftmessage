@@ -22,13 +22,15 @@ jobs:
         with:
           options: 'username=swiftmessage&theme=tokyonight&column=6&row=1&margin-w=10&no-bg=true'
           path: profile/trophy.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_TROPHY_TOKEN }}
 
       - name: Save trophies
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add profile/trophy.svg
+
           if ! git diff --cached --quiet; then
             git commit -m "Update GitHub trophies"
             git push
