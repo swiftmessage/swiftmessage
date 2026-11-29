@@ -16,3 +16,7 @@
 <div>  
   <a href="mailto:support@swiftmessage.org"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
 </div>
+
+### Github Stats
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=swiftmessage)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=swiftmessage)](https://git.io/streak-stats)
