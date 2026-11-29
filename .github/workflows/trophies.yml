@@ -1,0 +1,35 @@
+
+name: Generate GitHub Trophies
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate trophies
+        uses: soulteary/github-profile-trophy-action@v1
+        with:
+          options: 'username=swiftmessage&theme=tokyonight&column=6&row=1&margin-w=10&no-bg=true'
+          path: profile/trophy.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Save trophies
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/trophy.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update GitHub trophies"
+            git push
+          fi
