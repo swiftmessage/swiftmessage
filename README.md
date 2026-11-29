@@ -83,7 +83,85 @@
 
 ---
 
+
 <div align="center">
+
+<h2>🚀 Мои проекты</h2>
+
+<p>
+  Здесь собраны мои разработки, приложения
+  и проекты, над которыми я работал.
+</p>
+
+<h3>💙 SwiftMessage</h3>
+
+<p>
+  Мой основной проект, который я развиваю
+  и совершенствую.
+</p>
+
+<a href="https://www.swiftmessage.org">
+  <img src="https://img.shields.io/badge/SwiftMessage-Официальный_сайт-176BDB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<br><br>
+
+<h3>💻 Репозитории</h3>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/swiftmessage/NanoPlayer">
+        <img
+          width="100%"
+          height="180"
+          src="https://github-readme-stats.vercel.app/api/pin/?username=swiftmessage&repo=NanoPlayer&theme=tokyonight&hide_border=true&description_lines_count=2"
+          alt="NanoPlayer"
+        />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/swiftmessage/swiftmessageexeapp">
+        <img
+          width="100%"
+          height="180"
+          src="https://github-readme-stats.vercel.app/api/pin/?username=swiftmessage&repo=swiftmessageexeapp&theme=tokyonight&hide_border=true&description_lines_count=2"
+          alt="SwiftMessage EXE App"
+        />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/swiftmessage/WebStreamHelper">
+        <img
+          width="100%"
+          height="180"
+          src="https://github-readme-stats.vercel.app/api/pin/?username=swiftmessage&repo=WebStreamHelper&theme=tokyonight&hide_border=true&description_lines_count=2"
+          alt="WebStreamHelper"
+        />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/SwiftMessage-Group/swiftmessage-desktop">
+        <img
+          width="100%"
+          height="180"
+          src="https://github-readme-stats.vercel.app/api/pin/?username=SwiftMessage-Group&repo=swiftmessage-desktop&theme=tokyonight&hide_border=true&description_lines_count=2"
+          alt="SwiftMessage Desktop"
+        />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<a href="https://github.com/swiftmessage?tab=repositories">
+  <img src="https://img.shields.io/badge/Все_мои_проекты-GitHub-176BDB?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
 
 <h2>📈 График активности</h2>
 
