@@ -65,17 +65,21 @@
 
 ---
 
+
+
 <div align="center">
 
 <h2>🏆 Мои достижения</h2>
 
 <img
+  src="./profile/trophy.svg"
   width="98%"
-  src="https://github-profile-trophy-liard-delta.vercel.app/?username=swiftmessage&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6"
-  alt="Трофеи GitHub"
+  alt="Мои достижения GitHub"
 />
 
 </div>
+
+
 
 ---
 
